@@ -1,3 +1,7 @@
-main
-a.out
-*.o
+*
+!*/
+!*.c
+!*.h
+!*.md
+!.gitignore
+!Makefile
